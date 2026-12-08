@@ -13,7 +13,7 @@ opentelemetry-api==1.45.0
 opentelemetry-exporter-otlp-proto-grpc==1.45.0
 
 # OpenTelemetry — instrumentation helpers
-opentelemetry-instrumentation==0.66b0
+opentelemetry-instrumentation==0.67b1
 opentelemetry-instrumentation-asgi==0.66b0
 
 # Configuration via environment variables
